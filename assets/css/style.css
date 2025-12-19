@@ -1,0 +1,180 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+h1,h2 {
+  font-family: 'Playfair Display', serif;
+}
+
+.top-banner {
+  background:#d4af37;
+  text-align:center;
+  padding:6px;
+  font-weight:500;
+}
+
+.hero img {
+  height:50vh;
+  object-fit:cover;
+}
+
+.hero { position:relative; }
+
+.overlay {
+  position:absolute;
+  inset:0;
+  background:rgba(0,0,0,0.4);
+}
+
+.carousel-caption {
+  bottom:20%;
+  z-index:5;
+}
+
+.section { padding:80px 0; }
+
+.fade-in { animation: fadeIn 0.8s ease forwards; }
+.fade-up { opacity:0; transform:translateY(20px); animation: fadeUp 0.8s ease forwards; }
+
+@keyframes fadeIn {
+  from { opacity:0; }
+  to { opacity:1; }
+}
+
+@keyframes fadeUp {
+  to { opacity:1; transform:none; }
+}
+
+.mango-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.mango-card:hover {
+  transform: translateY(-6px);
+  box-shadow:0 20px 40px rgba(0,0,0,0.15);
+}
+
+.card img { height:220px; object-fit:cover; }
+
+.cities-strip {
+  background:#111;
+  color:#fff;
+  padding:30px 0;
+  text-align:center;
+}
+
+.cities span {
+  display:inline-block;
+  margin:6px 10px;
+  padding:6px 14px;
+  border:1px solid #d4af37;
+  border-radius:20px;
+  font-size:14px;
+}
+
+.step-card {
+  background:#fff;
+  padding:30px;
+  border-radius:16px;
+  box-shadow:0 12px 25px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+.step-card:hover { transform: translateY(-6px); }
+
+.step-number {
+  width:42px;
+  height:42px;
+  margin:0 auto 12px;
+  background:#d4af37;
+  border-radius:50%;
+  line-height:42px;
+  font-weight:600;
+}
+
+.price-card {
+  background:#fff;
+  padding:30px;
+  border-radius:16px;
+  text-align:center;
+  box-shadow:0 15px 30px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+.price-card:hover { transform: scale(1.03); }
+
+.highlight { border:2px solid #d4af37; }
+.price { font-size:26px; font-weight:600; }
+
+.whatsapp {
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  background:#25d366;
+  color:#fff;
+  padding:14px 20px;
+  border-radius:50px;
+  text-decoration:none;
+  font-weight:500;
+  z-index:1000;
+}
+
+
+/* === Carousel height stabilization (APPEND ONLY) === */
+.hero,
+.hero .carousel,
+.hero .carousel-inner,
+.hero .carousel-item {
+  height: 50vh;
+  min-height: 420px;
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* === Map lazy placeholder (v1.8.1) === */
+.map-placeholder {
+  position:absolute;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:500;
+  color:#666;
+  background:#f8f9fa;
+  z-index:1;
+  pointer-events:none;
+}
+
+.card iframe {
+  position:relative;
+  z-index:2;
+}
+
+
+/* === Accordion focus fix (v1.8.2) === */
+/* Prevent focused/active look when accordion is collapsed */
+.accordion-button:focus {
+  box-shadow: none;
+}
+.accordion-button:not(.collapsed) {
+  box-shadow: none;
+}
+
+
+/* === Prevent horizontal overflow (v1.8.4) === */
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+
+/* === Button micro-interactions (v1.8.5) === */
+.btn {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}

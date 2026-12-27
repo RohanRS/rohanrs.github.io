@@ -1,21 +1,87 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://qualityalphonsomangoes.com/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://qualityalphonsomangoes.com/assets/images/web/card-ratnagiri.jpg</image:loc>
+      <image:title>Quality Alphonso Mangoes - Ratnagiri Hapus</image:title>
+      <image:caption>Golden-saffron organic Ratnagiri Alphonso (Hapus) mangoes at Sachin Lanjekar's farm shed.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://qualityalphonsomangoes.com/assets/images/web/ripening-blush-plate.jpg</image:loc>
+      <image:title>Ripe Ratnagiri Alphonso (Hapus) Mangoes</image:title>
+      <image:caption>Naturally hay-ripened Ratnagiri Alphonso mangoes with a golden-red blush.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://qualityalphonsomangoes.com/assets/images/web/card-devgad.jpg</image:loc>
+      <image:title>Devgad Alphonso Mangoes</image:title>
+      <image:caption>Smooth-textured Devgad Alphonso mangoes from the Konkan coast.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://qualityalphonsomangoes.com/assets/images/web/ripening-payari.jpg</image:loc>
+      <image:title>Payari Mangoes from Ratnagiri</image:title>
+      <image:caption>Juicy, aromatic seasonal Payari mangoes from Konkan.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://qualityalphonsomangoes.com/assets/images/web/hero-konkan-orchard.jpg</image:loc>
+      <image:title>Konkan Alphonso Mango Orchard</image:title>
+      <image:caption>Lush green orchard trees laden with maturing Alphonso mangoes in Ratnagiri.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://qualityalphonsomangoes.com/assets/images/web/hero-packed-box.jpg</image:loc>
+      <image:title>Hay-Packed Ratnagiri Hapus Box</image:title>
+      <image:caption>Carbide-free Alphonso mangoes cushioned in natural dry hay for safe delivery across India.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://qualityalphonsomangoes.com/gallery.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qualityalphonsomangoes.com/assets/images/web/flowering-bloom-tree.jpg</image:loc>
+      <image:title>Alphonso Mango Tree in Full Bloom</image:title>
+      <image:caption>Mature Ratnagiri Alphonso mango tree covered in golden seasonal blossoms.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://qualityalphonsomangoes.com/assets/images/web/farm-konkan-view.jpg</image:loc>
+      <image:title>Ratnagiri Coastal Mango Orchard</image:title>
+      <image:caption>Konkan mango orchard overlooking the coastal backwaters.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://qualityalphonsomangoes.com/assets/images/web/farm-blooming-lane.jpg</image:loc>
+      <image:title>Blossoming Mango Orchard Lane</image:title>
+      <image:caption>Wide orchard lane lined with blossoming Alphonso trees in Ratnagiri.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://qualityalphonsomangoes.com/assets/images/web/processing-shed-wide.jpg</image:loc>
+      <image:title>Mango Sorting &amp; Grading Shed</image:title>
+      <image:caption>Freshly harvested Ratnagiri Hapus mangoes hand-sorted and weighed by grade.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://qualityalphonsomangoes.com/assets/images/web/ripening-golden-hay.jpg</image:loc>
+      <image:title>Natural Dry Hay Ripening</image:title>
+      <image:caption>Golden Alphonso mangoes ripened naturally in dry hay without calcium carbide.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://qualityalphonsomangoes.com/assets/images/web/packaging-double-hay-box.jpg</image:loc>
+      <image:title>Safe Ventilated Mango Packaging</image:title>
+      <image:caption>Double box of golden Alphonso mangoes packed safely with natural hay cushioning.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://qualityalphonsomangoes.com/blog.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qualityalphonsomangoes.com/assets/images/web/farm-grower-portrait.jpg</image:loc>
+      <image:title>Sachin Arun Lanjekar - Ratnagiri Orchard Owner</image:title>
+      <image:caption>Sachin Arun Lanjekar standing beneath Alphonso mango trees in his family orchard in Ratnagiri.</image:caption>
+    </image:image>
   </url>
 </urlset>

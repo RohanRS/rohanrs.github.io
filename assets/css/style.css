@@ -27,13 +27,13 @@ html {
   scroll-behavior: smooth;
   scroll-padding-top: 84px;
   max-width: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 body {
   font-family: 'Poppins', sans-serif;
   max-width: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
   color: #212529;
   background-color: #fff;
   transition: opacity 0.28s var(--ease-out-expo), transform 0.28s var(--ease-out-expo);
@@ -82,6 +82,8 @@ h2,
 
 /* === Navbar === */
 .site-navbar {
+  position: sticky;
+  top: 0;
   background: rgba(17, 17, 17, 0.94);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
@@ -101,12 +103,32 @@ h2,
 
 .site-navbar .navbar-brand {
   display: inline-flex;
-  flex-direction: column;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.6rem;
   line-height: 1.08;
-  padding-top: 0.15rem;
-  padding-bottom: 0.15rem;
+  padding-top: 0.1rem;
+  padding-bottom: 0.1rem;
   color: #fff;
   transition: opacity 0.2s ease;
+}
+
+.brand-logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: #fff;
+  border: 1.5px solid rgba(212, 175, 55, 0.7);
+  padding: 2px;
+  object-fit: contain;
+  flex-shrink: 0;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.28);
+}
+
+.brand-text {
+  display: inline-flex;
+  flex-direction: column;
+  line-height: 1.08;
 }
 
 .site-navbar .navbar-brand:hover {
@@ -210,6 +232,18 @@ h2,
   bottom: 18%;
   z-index: 5;
   text-shadow: 0 3px 16px rgba(0, 0, 0, 0.55);
+  pointer-events: none;
+}
+
+.carousel-caption a,
+.carousel-caption button {
+  pointer-events: auto;
+}
+
+.carousel-control-prev,
+.carousel-control-next,
+.carousel-indicators {
+  z-index: 6;
 }
 
 .hero-eyebrow {
@@ -240,31 +274,8 @@ h2,
   color: rgba(255, 255, 255, 0.94);
 }
 
-.carousel-item:not(:first-child).active .carousel-caption > * {
-  animation: captionRise 0.65s var(--ease-out-expo) both;
-}
-
-.carousel-item:not(:first-child).active .carousel-caption > *:nth-child(2) {
-  animation-delay: 0.08s;
-}
-
-.carousel-item:not(:first-child).active .carousel-caption > *:nth-child(3) {
-  animation-delay: 0.16s;
-}
-
-.carousel-item:not(:first-child).active .carousel-caption > *:nth-child(4) {
-  animation-delay: 0.24s;
-}
-
-@keyframes captionRise {
-  from {
-    opacity: 0;
-    transform: translateY(18px);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
+.carousel-caption .hero-title + .btn {
+  margin-top: 0.85rem;
 }
 
 .carousel-indicators [data-bs-target] {
@@ -744,6 +755,40 @@ h2,
   line-height: 1.72;
   color: #4a4538;
   margin-bottom: 0.85rem;
+}
+
+.legacy-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 1.5rem auto 1.65rem;
+  padding: 1rem 0;
+  border-top: 1px solid rgba(212, 175, 55, 0.35);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+}
+
+.legacy-stat-value {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.15rem, 2vw, 1.4rem);
+  font-weight: 700;
+  color: #8a6b0d;
+  line-height: 1.2;
+}
+
+.legacy-stat-label {
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #5c5442;
+  margin-top: 0.2rem;
+}
+
+@media (max-width: 576px) {
+  .legacy-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.85rem 0.5rem;
+    padding: 0.9rem 0;
+  }
 }
 
 /* === Stories / Blog Page === */
@@ -1653,6 +1698,21 @@ h2,
 @media (max-width: 576px) {
   .section {
     padding: 58px 0;
+  }
+
+  .brand-logo {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+  }
+
+  .brand-owner {
+    font-size: 0.56rem;
+    letter-spacing: 0.11em;
+  }
+
+  .brand-main {
+    font-size: 0.96rem;
   }
 
   .hero,
